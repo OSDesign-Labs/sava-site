@@ -1,0 +1,16 @@
+{
+  "name": "sava-gpu",
+  "private": true,
+  "type": "module",
+  "description": "Builds vendor/sava-gpu.js (the WebGPU hero renderer, using Vercel's vgpu) from hero-gpu.js + hero.wgsl.",
+  "scripts": {
+    "build": "vite build && esbuild ../vendor/sava-gpu.js --minify --format=esm --target=es2022 --allow-overwrite --outfile=../vendor/sava-gpu.js"
+  },
+  "dependencies": {
+    "vgpu": "0.6.0"
+  },
+  "devDependencies": {
+    "vite": "6.0.7",
+    "esbuild": "0.24.2"
+  }
+}

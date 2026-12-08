@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SAVÁ, streetwear from Maputo</title>
+  <meta name="description" content="Concept website proposal for SAVÁ, contemporary streetwear by Sânia Bacar, Maputo." />
+  <link rel="preload" href="fonts/anybody-var.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/schibsted-grotesk-var.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css?v=4" />
+</head>
+<body>
+  <!-- Trace of the SAVÁ logotype (wide, no crossbars). Swap for her vector file when she sends it. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="wordmark" viewBox="-2 -26 392 106">
+      <g fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="miter" stroke-miterlimit="10">
+        <path d="M86 4.5H19Q4.5 4.5 4.5 19v4.5Q4.5 38 19 38h50q14.5 0 14.5 14.5V57Q83.5 71.5 69 71.5H2" />
+        <path d="M100 76 145 4 190 76" />
+        <path d="M196 4 241 76 286 4" />
+        <path d="M292 76 337 4 382 76" />
+        <path d="M349 -9 373 -21" stroke-width="10" />
+      </g>
+    </symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <a href="#top" class="nav__logo" aria-label="SAVÁ, back to top"><svg><use href="#wordmark" /></svg></a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#prints">Prints</a>
+      <a href="#show">Runway</a>
+      <a href="#tees">T-shirts</a>
+      <a href="#story">Story</a>
+    </nav>
+    <a href="#order" class="nav__order">Order</a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero__field">
+        <canvas class="hero__gl" aria-hidden="true"></canvas>
+        <figure class="hero__photo">
+          <img src="img/look-02.jpg" alt="A model on the SA Fashion Week runway in a SAVÁ white-on-cobalt wave shirt and cobalt trousers." fetchpriority="high" />
+        </figure>
+        <p class="hero__hint">Move across the print to straighten it.</p>
+      </div>
+      <div class="hero__text">
+        <h1 class="hero__mark"><svg aria-hidden="true"><use href="#wordmark" /></svg><span class="sr">SAVÁ</span></h1>
+        <p class="hero__lede">Contemporary streetwear from Maputo, by Sânia Bacar.</p>
+      </div>
+    </section>
+
+    <section class="quote" aria-labelledby="quote-h">
+      <h2 id="quote-h" class="sr">What SAVÁ is about</h2>
+      <blockquote>
+        <p>Between tension and flow, structure and freedom. Savá exists in the space where opposites merge.</p>
+        <footer>From the “Wear the paradox” campaign, January 2025</footer>
+      </blockquote>
+      <p class="quote__about">Sânia trained at FEDISA fashion school and builds SAVÁ around one idea: show the potential of the African continent, and its culture, through fashion and art. She works from life, nature and architecture.</p>
+    </section>
+
+    <section class="prints" id="prints">
+      <h2 class="display prints__title">Two prints, one argument</h2>
+      <div class="prints__grid">
+        <figure class="print print--mono">
+          <img src="img/look-01.jpg" alt="Full-length cobalt kaftan covered in the white SAVÁ monogram, set on the diagonal, with gold sphere buttons." loading="lazy" />
+          <figcaption><strong>The monogram</strong> Her name, repeated on a strict diagonal. This is the structure.</figcaption>
+        </figure>
+        <figure class="print print--wave">
+          <img src="img/look-06.jpg" alt="Wave-print trousers, loose white lines on cobalt, under a patchwork knit vest." loading="lazy" />
+          <figcaption><strong>The wave</strong> White lines that never run straight, here on the trousers. This is the flow.</figcaption>
+        </figure>
+        <figure class="print print--both">
+          <img src="img/look-03.jpg" alt="Polo with a cobalt monogram panel at the waist, the wave print across the chest and patchwork on the shoulders." loading="lazy" />
+          <figcaption><strong>Both at once</strong> The polo cuts the monogram, the wave and the patchwork into a single garment.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="show" id="show">
+      <div class="show__head">
+        <h2 class="display">The MAPUTO collection on the runway</h2>
+        <p>South African Fashion Week SS24, Mall of Africa, April 2024. Scroll sideways through the looks.</p>
+      </div>
+      <ul class="show__rail" tabindex="0" aria-label="Runway looks">
+        <li><img src="img/look-01.jpg" alt="Monogram kaftan with gold sphere buttons." loading="lazy" /><span>Monogram kaftan</span></li>
+        <li><img src="img/look-02.jpg" alt="Wave shirt with cobalt trousers." loading="lazy" /><span>Wave shirt, cobalt trousers</span></li>
+        <li><img src="img/look-03.jpg" alt="Wave and monogram polo with khaki shorts." loading="lazy" /><span>Wave polo, khaki shorts</span></li>
+        <li><img src="img/look-04.jpg" alt="Patchwork shirt and shorts in cobalt, ochre and white, with a matching head wrap." loading="lazy" /><span>Patchwork set</span></li>
+        <li><img src="img/look-06.jpg" alt="Patchwork knit vest over wave trousers." loading="lazy" /><span>Patchwork vest, wave trousers</span></li>
+        <li><img src="img/look-05.jpg" alt="The finale line-up of models walking together." loading="lazy" /><span>Finale</span></li>
+      </ul>
+      <p class="credit">Runway photos ©2024 Vine Imagery for SA Fashion Week. Look names are descriptions, not product names.</p>
+    </section>
+
+    <section class="depth" id="depth" aria-labelledby="depth-h">
+      <div class="depth__pin">
+        <canvas class="depth__gl" aria-hidden="true"></canvas>
+        <div class="depth__copy">
+          <h2 id="depth-h" class="display">One runway photo, lifted off the page</h2>
+          <ol class="depth__steps">
+            <li class="js-step is-on">The photo, rebuilt from points</li>
+            <li class="js-step">The model, cut from the runway wall</li>
+            <li class="js-step">The look, turned in space</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="tees" id="tees">
+      <div class="tees__head">
+        <h2 class="display">New T-shirts</h2>
+        <p>Released July 2025. Drag a shirt sideways to turn it.</p>
+      </div>
+      <div class="tees__grid"></div>
+    </section>
+
+    <section class="story" id="story">
+      <h2 class="display">So far</h2>
+      <ol class="story__list">
+        <li>
+          <time datetime="2024-04">April 2024</time>
+          <div>
+            <h3>MAPUTO at South African Fashion Week</h3>
+            <p>SS24 collection, shown on day three at the Mall of Africa. Bright, young, built on her own print.</p>
+          </div>
+          <img src="img/look-05.jpg" alt="" loading="lazy" />
+        </li>
+        <li>
+          <time datetime="2025-01">January 2025</time>
+          <div>
+            <h3>Wear the paradox</h3>
+            <p>Campaign. Creative direction by @essssbeee, styling by @humairahbay, photography by @mvlcolmm, with @humairahbay and @mr.mazivila.</p>
+          </div>
+          <img src="img/campaign-2025.jpg" alt="" loading="lazy" />
+        </li>
+        <li>
+          <time datetime="2025-07">July 2025</time>
+          <div>
+            <h3>New T-shirts</h3>
+            <p>Nine colourways, shown as 3D turntables on her Instagram.</p>
+          </div>
+          <img src="img/tee-thumb.jpg" alt="" loading="lazy" />
+        </li>
+      </ol>
+    </section>
+
+    <section class="order" id="order">
+      <canvas class="order__print" aria-hidden="true"></canvas>
+      <div class="order__card">
+        <h2 class="display">Made in Maputo. Ask for yours.</h2>
+        <p>Orders, sizes and delivery are handled directly on WhatsApp.</p>
+        <div class="order__actions">
+          <a class="btn js-wa" href="#order">Order on WhatsApp</a>
+          <a class="link" href="https://www.instagram.com/sava____official/" target="_blank" rel="noopener">See new pieces on Instagram</a>
+        </div>
+        <p class="order__note" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <svg class="foot__mark" aria-hidden="true"><use href="#wordmark" /></svg>
+    <p>Concept proposal, not the official SAVÁ site. Photos from @sava____official.</p>
+  </footer>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="js/photos.js?v=4"></script>
+  <script src="js/main.js?v=4"></script>
+</body>
+</html>
